@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Microsoft Office Skills Challenge</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- ===========================
+             LANDING SCREEN
+        ============================ -->
+
+        <section class="landing-screen" id="landingScreen">
+
+            <div class="landing-card">
+
+                <span class="badge">
+
+                    MICROSOFT OFFICE QUIZ
+
+                </span>
+
+                <h1>
+
+                    Microsoft Office
+
+                    <span>Skills Challenge</span>
+
+                </h1>
+
+                <p class="subtitle">
+
+                    Test your knowledge of Microsoft Word, Excel,
+                    PowerPoint and PDF through a fun interactive
+                    assessment.
+
+                </p>
+
+                <div class="quiz-info">
+
+                    <div class="info-card">
+
+                        <h3>20</h3>
+
+                        <p>Questions</p>
+
+                    </div>
+
+                    <div class="info-card">
+
+                        <h3>4</h3>
+
+                        <p>Categories</p>
+
+                    </div>
+
+                    <div class="info-card">
+
+                        <h3>Instant</h3>
+
+                        <p>Results</p>
+
+                    </div>
+
+                </div>
+
+                <button id="startButton">
+
+                    Start Assessment →
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ===========================
+             INSTRUCTIONS
+        ============================ -->
+
+        <section class="modal hidden" id="instructionModal">
+
+            <div class="modal-card">
+
+                <h2>📋 Instructions</h2>
+
+                <ul class="instruction-list">
+
+                    <li>
+                        <span>✓</span>
+                        20 Multiple Choice Questions
+                    </li>
+
+                    <li>
+                        <span>✓</span>
+                        5 Questions from each category
+                    </li>
+
+                    <li>
+                        <span>✓</span>
+                        Select only ONE answer
+                    </li>
+
+                    <li>
+                        <span>✓</span>
+                        Results are shown immediately
+                    </li>
+
+                </ul>
+
+                <button id="beginButton">
+
+                    Begin Assessment
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ===========================
+             QUIZ SCREEN
+        ============================ -->
+
+        <section id="quizScreen" class="hidden">
+
+            <div class="quiz-container">
+
+                <!-- Progress -->
+
+                <div class="progress-area">
+
+                    <div class="progress-top">
+
+                        <span id="questionCounter">
+
+                            Question 1 of 20
+
+                        </span>
+
+                        <span id="questionCategory">
+
+                            🟦 Microsoft Word
+
+                        </span>
+
+                    </div>
+
+                    <div class="progress-bar">
+
+                        <div class="progress-fill"></div>
+
+                    </div>
+
+                </div>
+
+                <!-- Question -->
+
+                <div class="question-card">
+
+                    <h2 id="questionText">
+
+                        Question appears here...
+
+                    </h2>
+
+                </div>
+
+                <!-- Answers -->
+
+                <div class="answers">
+
+                    <button class="answer-btn"></button>
+
+                    <button class="answer-btn"></button>
+
+                    <button class="answer-btn"></button>
+
+                    <button class="answer-btn"></button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===========================
+             RESULT SCREEN
+        ============================ -->
+
+        <section id="resultScreen" class="hidden">
+
+            <div class="result-container">
+
+                <div class="result-card">
+
+                    <h1>
+
+                        Assessment Complete 🎉
+
+                    </h1>
+
+                    <h2 id="performanceMessage">
+
+                        Excellent!
+
+                    </h2>
+
+                    <p class="result-message">
+
+                        Great job completing the Microsoft Office Skills Challenge.
+
+                    </p>
+
+                    <div class="score-circle">
+
+                        <h2 id="percentageScore">
+
+                            90%
+
+                        </h2>
+
+                    </div>
+
+                    <p id="finalScore">
+
+                        18 / 20 Correct
+
+                    </p>
+
+                    <p id="pointsEarned">
+
+                        18 Points Earned
+
+                    </p>
+
+                    <div class="completion-badge">
+
+                        ✔ Assessment Finished
+
+                    </div>
+
+                    <p class="footer-text">
+
+                        Thank you for participating.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/questions.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
